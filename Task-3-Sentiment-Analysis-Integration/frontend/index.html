@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sentiment Analyzer — Task 3</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Sentiment Analyzer</h1>
+    <p class="subtitle">Type a review or comment and press Analyze.</p>
+
+    <textarea id="inputText" placeholder="Type your review here..." rows="6"></textarea>
+    <div class="controls">
+      <button id="analyzeBtn">Analyze Sentiment</button>
+      <span id="loading" class="hidden">Analyzing…</span>
+    </div>
+
+    <section id="result" class="result hidden">
+      <h2>Result</h2>
+      <p id="label"></p>
+      <p id="score"></p>
+    </section>
+
+    <section id="error" class="error hidden"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
